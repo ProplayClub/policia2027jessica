@@ -1,0 +1,13 @@
+POLÍCIA 2027 — JÉSSICA | V26-J01 | PRÉVIA VISUAL
+
+Base: index(2).html V26 de André. Layout e motor de treino preservados. Rosa provisório #EC4899. Cores funcionais do calendário, musculatura e escalas preservadas.
+
+PUBLICAÇÃO: extraia o ZIP e envie os arquivos da pasta para a raiz de policia2027jessica (main). Em Settings > Pages, Deploy from a branch, main, / (root). O arquivo firestore.rules serve apenas para a etapa posterior do Firebase.
+
+Abertura e cabeçalho provisórios; ícones derivados do emblema GCM presente no banner original, não do arquivo oficial de alta resolução. Substituir pela arte definitiva quando aprovada. A abertura móvel mantém o comportamento V26 de cerca de 3 s, sem zoom; desktop abre calendário.
+
+Esta edição é visual: ficha de André removida, calendário de dezembro a março sem treino individual prescrito, escalas de evolução femininas provisórias, sem dados privados embutidos. Os módulos de séries e cardio do treino permanecem no código; serão exibidos quando houver prescrição. As metas adicionais não foram aprovadas.
+
+Firebase DESATIVADO. O botão Google informa modo local. A configuração original não está presente. Namespace local, cache e caminho futuro Firestore separados. Para habilitar, criar projeto Firebase independente, ajustar regras e autenticação, revisar migração dos registros locais para a conta e validar em dois dispositivos.
+
+IMPORTANTE: JESSICA_DADOS_INICIAIS_PRIVADO.json (entregue separadamente) NÃO deve ser enviado ao GitHub. Importar apenas no app, via BACKUP, no dispositivo dela. Os resultados são relatos, sem validação de técnica/tempo. O peso histórico consta sem data fictícia. Não usar o app local para dados sensíveis em aparelho compartilhado. Exportar backup antes de atualizações.

@@ -1,0 +1,5 @@
+const PREFIX='policia2027jessica-', CACHE=PREFIX+'v26-j01';
+const ASSETS=['./','./index.html','./manifest.json','./icon.svg?v=j01','./icon-192.png','./icon-192.png?v=j01','./icon-512.png','./icon-512.png?v=j01','./icon-maskable-512.png','./icon-maskable-512.png?v=j01','./banner.webp','./abertura.webp','./GCM.ico'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return;e.respondWith(fetch(e.request).catch(async()=>{const c=await caches.open(CACHE);return await c.match(e.request)||(e.request.mode==='navigate'?await c.match(new URL('index.html',self.registration.scope).href):null)||Response.error()}));});
