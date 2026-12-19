@@ -1,11 +1,5 @@
-Atualização J03: abertura móvel definitiva fornecida por André, preservada sem cortes ou edição. Cabeçalho horizontal inalterado.
+POLÍCIA 2027 — JÉSSICA | V26-J05
 
-POLÍCIA 2027 — JÉSSICA | V26-J03
+Publicar todos os arquivos deste pacote na raiz do repositório policia2027jessica. Se J04 já estiver publicada, basta substituir index.html e service-worker.js e adicionar banner-topo-v26.webp. O cabeçalho é o arquivo original da V26 de André, sem alteração, no desktop e nos dois recortes mobile. A abertura móvel rosa permanece intacta. Calendário desde 19/12/2026 e chaves de armazenamento preservados.
 
-Atualização da V26-J01: quatro meses em uma linha nas barras horizontais, início em 19/12/2026, banners exclusivos provisórios (abertura móvel embutida no HTML, cabeçalho externo com nome exclusivo), cache J02. O layout restante, dados locais e motor do treino foram preservados. Nenhuma ficha foi criada.
-
-PUBLICAÇÃO: substitua os arquivos na raiz de policia2027jessica (main). Publique index.html, manifest.json, service-worker.js, banners e ícones. Não apague dados do navegador. Exporte um backup antes. Os antigos banner.webp e abertura.webp podem ser removidos depois da atualização; não são mais usados.
-
-Firebase: painel de configuração habilitado, sem projeto ou credenciais predefinidos. Crie um projeto Firebase independente com ID policia2027jessica (ou sufixo gerado pelo Firebase). Registre um app Web, habilite login Google, autorize proplayclub.github.io, crie Cloud Firestore Standard em modo produção e publique firestore.rules na aba Regras do Firestore (não basta subir ao GitHub). Envie a configuração pública Web para integração definitiva; alternativamente, use JSON válido no painel BACKUP > Configuração inicial do Firebase. Configuração manual é por navegador. Não envie chave privada ou conta de serviço. A autenticação e sincronização reais ainda não foram testadas. A regra permite apenas documentos do próprio UID em cada conta. Antes de usar dados pessoais, confirmar isolamento entre contas e, se desejado, restringir ao UID da Jéssica.
-
-Antes do login, exporte backup se houver registros locais; após login e sincronização inicial, importe-o na conta correta. Não publique JSON privado no GitHub. A ficha de treinos segue pendente de aprovação. Os banners são provisórios e o emblema foi extraído do banner-base (não arquivo oficial em alta definição).
+Firebase independente integrado. As regras restritivas já foram publicadas no console. Não substitua por regras antigas. Nenhum arquivo com e-mail de login ou avaliações privadas deve ser publicado no GitHub. Não importar dados pessoais antes do teste de sincronização. Entrar com a conta Google autorizada de Jéssica; esperar SINCRONIZADO. Testar registro fictício nos dois dispositivos, sem excluir registros reais. Treinamentos e metas individuais ainda não aprovados.
