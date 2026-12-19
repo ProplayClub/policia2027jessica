@@ -1,5 +1,3 @@
-POLÍCIA 2027 — JÉSSICA | V26-J06
-
-Atualização visual: dias sem prescrição e planejados em branco; concluídos em rosa #EC4899; descanso e demais estados preservados. Não altera treinos, metas, dados, login, Firebase ou regras.
-
-Se J05 está publicada, substitua somente index.html e service-worker.js no repositório policia2027jessica. Os demais arquivos continuam iguais. Atualize o navegador após a publicação. Não limpe dados do site nem importe novamente o backup.
+POLÍCIA 2027 — JÉSSICA — V26-J07 / V001
+Atualizar index.html, service-worker.js, banner-topo-pc.webp, banner-topo-mobile.webp, abertura-jessica.webp.
+Firebase Jéssica e chaves locais existentes preservados. Não publicar JSON privado.
