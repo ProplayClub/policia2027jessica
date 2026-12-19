@@ -1,13 +1,9 @@
-POLÍCIA 2027 — JÉSSICA | V26-J01 | PRÉVIA VISUAL
+POLÍCIA 2027 — JÉSSICA | V26-J02
 
-Base: index(2).html V26 de André. Layout e motor de treino preservados. Rosa provisório #EC4899. Cores funcionais do calendário, musculatura e escalas preservadas.
+Atualização da V26-J01: quatro meses em uma linha nas barras horizontais, início em 19/12/2026, banners exclusivos provisórios (abertura móvel embutida no HTML, cabeçalho externo com nome exclusivo), cache J02. O layout restante, dados locais e motor do treino foram preservados. Nenhuma ficha foi criada.
 
-PUBLICAÇÃO: extraia o ZIP e envie os arquivos da pasta para a raiz de policia2027jessica (main). Em Settings > Pages, Deploy from a branch, main, / (root). O arquivo firestore.rules serve apenas para a etapa posterior do Firebase.
+PUBLICAÇÃO: substitua os arquivos na raiz de policia2027jessica (main). Publique index.html, manifest.json, service-worker.js, banners e ícones. Não apague dados do navegador. Exporte um backup antes. Os antigos banner.webp e abertura.webp podem ser removidos depois da atualização; não são mais usados.
 
-Abertura e cabeçalho provisórios; ícones derivados do emblema GCM presente no banner original, não do arquivo oficial de alta resolução. Substituir pela arte definitiva quando aprovada. A abertura móvel mantém o comportamento V26 de cerca de 3 s, sem zoom; desktop abre calendário.
+Firebase: painel de configuração habilitado, sem projeto ou credenciais predefinidos. Crie um projeto Firebase independente com ID policia2027jessica (ou sufixo gerado pelo Firebase). Registre um app Web, habilite login Google, autorize proplayclub.github.io, crie Cloud Firestore Standard em modo produção e publique firestore.rules na aba Regras do Firestore (não basta subir ao GitHub). Envie a configuração pública Web para integração definitiva; alternativamente, use JSON válido no painel BACKUP > Configuração inicial do Firebase. Configuração manual é por navegador. Não envie chave privada ou conta de serviço. A autenticação e sincronização reais ainda não foram testadas. A regra permite apenas documentos do próprio UID em cada conta. Antes de usar dados pessoais, confirmar isolamento entre contas e, se desejado, restringir ao UID da Jéssica.
 
-Esta edição é visual: ficha de André removida, calendário de dezembro a março sem treino individual prescrito, escalas de evolução femininas provisórias, sem dados privados embutidos. Os módulos de séries e cardio do treino permanecem no código; serão exibidos quando houver prescrição. As metas adicionais não foram aprovadas.
-
-Firebase DESATIVADO. O botão Google informa modo local. A configuração original não está presente. Namespace local, cache e caminho futuro Firestore separados. Para habilitar, criar projeto Firebase independente, ajustar regras e autenticação, revisar migração dos registros locais para a conta e validar em dois dispositivos.
-
-IMPORTANTE: JESSICA_DADOS_INICIAIS_PRIVADO.json (entregue separadamente) NÃO deve ser enviado ao GitHub. Importar apenas no app, via BACKUP, no dispositivo dela. Os resultados são relatos, sem validação de técnica/tempo. O peso histórico consta sem data fictícia. Não usar o app local para dados sensíveis em aparelho compartilhado. Exportar backup antes de atualizações.
+Antes do login, exporte backup se houver registros locais; após login e sincronização inicial, importe-o na conta correta. Não publique JSON privado no GitHub. A ficha de treinos segue pendente de aprovação. Os banners são provisórios e o emblema foi extraído do banner-base (não arquivo oficial em alta definição).
