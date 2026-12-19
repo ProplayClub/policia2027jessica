@@ -1,5 +1,5 @@
-POLÍCIA 2027 — JÉSSICA | V26-J05
+POLÍCIA 2027 — JÉSSICA | V26-J06
 
-Publicar todos os arquivos deste pacote na raiz do repositório policia2027jessica. Se J04 já estiver publicada, basta substituir index.html e service-worker.js e adicionar banner-topo-v26.webp. O cabeçalho é o arquivo original da V26 de André, sem alteração, no desktop e nos dois recortes mobile. A abertura móvel rosa permanece intacta. Calendário desde 19/12/2026 e chaves de armazenamento preservados.
+Atualização visual: dias sem prescrição e planejados em branco; concluídos em rosa #EC4899; descanso e demais estados preservados. Não altera treinos, metas, dados, login, Firebase ou regras.
 
-Firebase independente integrado. As regras restritivas já foram publicadas no console. Não substitua por regras antigas. Nenhum arquivo com e-mail de login ou avaliações privadas deve ser publicado no GitHub. Não importar dados pessoais antes do teste de sincronização. Entrar com a conta Google autorizada de Jéssica; esperar SINCRONIZADO. Testar registro fictício nos dois dispositivos, sem excluir registros reais. Treinamentos e metas individuais ainda não aprovados.
+Se J05 está publicada, substitua somente index.html e service-worker.js no repositório policia2027jessica. Os demais arquivos continuam iguais. Atualize o navegador após a publicação. Não limpe dados do site nem importe novamente o backup.

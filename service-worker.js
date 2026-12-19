@@ -1,4 +1,4 @@
-const PREFIX='policia2027jessica-', CACHE=PREFIX+'v26-j05';
+const PREFIX='policia2027jessica-', CACHE=PREFIX+'v26-j06';
 const ASSETS=['./','./index.html','./manifest.json','./icon.svg?v=j02','./icon-192.png','./icon-192.png?v=j02','./icon-512.png','./icon-512.png?v=j02','./icon-maskable-512.png','./icon-maskable-512.png?v=j02','./banner-topo-v26.webp','./banner-topo-v26.webp?v=j05','./abertura-jessica.webp','./GCM.ico'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
