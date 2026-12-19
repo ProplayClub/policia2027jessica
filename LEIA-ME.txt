@@ -1,4 +1,4 @@
-POLÍCIA 2027 — JÉSSICA — V26-J08 / V001
-Atualizar index.html, service-worker.js, banner-topo-pc.webp, banner-topo-mobile.webp.
-Abertura e dados existentes preservados. Não publicar JSON privado.
-Ajustes condicionais: AVALIAÇÃO FÍSICA > ÍNDICES ATUAIS, na data selecionada.
+POLÍCIA 2027 — JÉSSICA — V26-J09 / V001
+Atualizar index.html e service-worker.js.
+EVOLUÇÃO: cinco indicadores; flexões meta 25; peso com barra compatível com referências privadas anteriores.
+Treinos, banners e dados preservados. Não publicar JSON privado.
